@@ -559,7 +559,7 @@ export const translations: Record<Locale, Translations> = {
     },
     morphStage: {
       eyebrow: "YOUTUBE · @FEEDEN_",
-      heading: "Latest on YouTube.",
+      heading: "Newest on YouTube.",
       subheading:
         "Challenges, live reactions, and the best moments from stream, straight from the official channel.",
       cardHeader: "LATEST VIDEOS",
